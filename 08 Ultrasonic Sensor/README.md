@@ -13,4 +13,4 @@ In this project we connect and configure a ultrasonic sensor, then calculate and
 ### Learning Outcome
 * Connection of Ultrasonic Sensor to Arduino.
 * Generation of a trigger pulse. 
-* Calculate the distance using: \(Distance = Speed \times Time\).
+* Calculate the distance using: Distance = Speed * Time
