@@ -14,11 +14,13 @@ This repo consist of projects I've made as a part of intership at [Stem Robotics
  5.   [Pushdown Button with debouncing](./05%20Pushdown%20Button%20with%20debouncing/)
  6.   [Melody Buzzer](./06%20Melody%20Buzzer/)
  7.   [Temperature Sensor](./07%20Temperature%20Sensor/)
- 8.   [Ultrasonic Sensor](./08%20Ultrasonic%20Sensor/)
+ 8.   [Ultra Sonic Sensor](./08%20Ultrasonic%20Sensor/)
  9.   [Servo Motor](./09%20Servo%20Motor/)
  10.  [H Bridge Motor Driver](./10%20H%20Bridge%20Motor%20Driver/)
- 11. a. [Common Cathode 7 Segment Display](./11a%20Common%20Cathode%207%20Segment%20Display/)
- 11. b. [Common Anode 7 Segment Display](./11b%20Common%20Anode%207%20Segment%20Display/)
+ 11. 
+     a. [Common Cathode 7 Segment Display](./11a%20Common%20Cathode%207%20Segment%20Display/)
+     b. [Common Anode 7 Segment Display](./11b%20Common%20Anode%207%20Segment%20Display/)
+ 12.  [Clock Display](./12%20Clock%20Display%20Using%20Four%207%20Segment%20Displays/)
 
 ### Project File Structure
 Each project contains a source code`(project_name.ino)`, a schema`(schema.png)` and a `README.md` explaining basic things about the project.
@@ -30,7 +32,7 @@ Each project contains a source code`(project_name.ino)`, a schema`(schema.png)` 
 ```
 
 ### Software used
-* [Tinkercad](https://www.tinkercad.com/)
+* [Tikercad](https://www.tinkercad.com/)
 
 ### Disclaimer
 
