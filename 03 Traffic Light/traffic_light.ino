@@ -1,6 +1,6 @@
-#define RED__LED 10;
-#define YELLOW_LED 12;
-#define GREEN_LED 11;
+#define RED__LED 10
+#define YELLOW_LED 12
+#define GREEN_LED 11
 
 int timedelay = 200;
 
