@@ -1,5 +1,5 @@
-#define TRIGGER_PIN 7;
-#define ECHO_PIN 6;
+#define TRIGGER_PIN 7
+#define ECHO_PIN 6
 
 int preVal = 0;
 int time;

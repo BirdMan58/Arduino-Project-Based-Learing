@@ -1,7 +1,7 @@
-#define RED_LED 10;
-#define YELLOW_LED 11;
-#define GREEN_LED 12;
-#define TEMP_SENSOR A0;
+#define RED_LED 10
+#define YELLOW_LED 11
+#define GREEN_LED 12
+#define TEMP_SENSOR A0
 
 int timeDelay = 100;
 int tempVal;

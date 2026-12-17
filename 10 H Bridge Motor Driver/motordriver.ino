@@ -1,8 +1,8 @@
-#define MOTOR_POS_PIN 7;
-#define MOTOR_NEG_PIN 6;
+#define MOTOR_POS_PIN 7
+#define MOTOR_NEG_PIN 6
 
-#define ENABLE12_PIN 5;
-#define ENABLE34_PIN 3;
+#define ENABLE12_PIN 5
+#define ENABLE34_PIN 3
 
 void setup() {
 	pinMode(MOTOR_POS_PIN, OUTPUT);
